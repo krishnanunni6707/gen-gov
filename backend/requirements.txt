@@ -21,3 +21,7 @@ lxml>=4.9.3
 aiohttp>=3.9.1
 trafilatura>=1.6.4
 readability-lxml>=0.8.1
+
+fastapi>=0.136.0
+uvicorn>=0.30.0
+pydantic>=2.0.0

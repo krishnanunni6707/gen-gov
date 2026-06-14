@@ -4,9 +4,9 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 
-from .extractors.pdf_extractor import extract_pdf
-from .extractors.docx_extractor import extract_docx
-from .extractors.image_extractor import extract_image_text
+from extractors.pdf_extractor import extract_pdf
+from extractors.docx_extractor import extract_docx
+from extractors.image_extractor import extract_image_text
 
 BASE_DIR = os.path.dirname(__file__)
 DOWNLOADS = os.path.join(BASE_DIR, "downloads")
